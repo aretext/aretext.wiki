@@ -15,3 +15,11 @@ EX commands
 | :w!            | Force save          | Implemented   |              |
 | :sq!            | Force Save and Quit          | Implemented   |  Only in aretext             |
 | :wq!            | Force Save and Quit          | Implemented   |            |
+| :r!            | Force reload          | Implemented   |    Only in aretext          |
+| :f            | Find and open         | Implemented   |              |
+| :p            | Open previous document        | Implemented   |       Only in aretext       |
+| :n            | Open next document        | Implemented   |       Only in aretext       |
+| :ta            | Toggle show tabs        | Implemented   |       Only in aretext       |
+| :te            | Toggle tab expand     | Implemented   |       Only in aretext       |
+| :te            | Toggle tab expand     | Implemented   |       Only in aretext       |
+| :te            | Toggle tab expand     | Implemented   |       Only in aretext       |
