@@ -9,12 +9,12 @@ EX commands
 | :s                | Save                   | Implemented       | Only in aretext   |
 | :w                | Save                   | Implemented       |                   |
 | :q                | Quit                   | Implemented       |                   |
-| :sq               | Save and Quit          | Implemented       | Only in aretext   |
-| :wq               | Save and Quit          | Implemented       |                   |
+| :sq               | Save and quit          | Implemented       | Only in aretext   |
+| :wq               | Save and quit          | Implemented       |                   |
 | :s!               | Force save             | Implemented       | Only in aretext   |
 | :w!               | Force save             | Implemented       |                   |
-| :sq!              | Force Save and Quit    | Implemented       | Only in aretext   |
-| :wq!              | Force Save and Quit    | Implemented       |                   |
+| :sq!              | Force save and quit    | Implemented       | Only in aretext   |
+| :wq!              | Force save and quit    | Implemented       |                   |
 | :r!               | Force reload           | Implemented       | Only in aretext   |
 | :f                | Find and open          | Implemented       |                   |
 | :p                | Open previous document | Implemented       | Only in aretext   |
