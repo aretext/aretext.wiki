@@ -11,7 +11,7 @@ EX commands
 | :q            | Quit          | Implemented   |               |
 | :sq            | Save and Quit          | Implemented   |  Only in aretext             |
 | :wq            | Save and Quit          | Implemented   |               |
-| :sq            | Save and Quit          | Implemented   |  Only in aretext             |
-| :sq            | Save and Quit          | Implemented   |  Only in aretext             |
-| :sq            | Save and Quit          | Implemented   |  Only in aretext             |
-| :sq            | Save and Quit          | Implemented   |  Only in aretext             |
+| :s!            | Force save          | Implemented   |  Only in aretext             |
+| :w!            | Force save          | Implemented   |              |
+| :sq!            | Force Save and Quit          | Implemented   |  Only in aretext             |
+| :wq!            | Force Save and Quit          | Implemented   |            |
